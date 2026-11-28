@@ -1,0 +1,3480 @@
+{
+  "ranAtUtc": "2026-11-28T07:25:18.512Z",
+  "passed": 11,
+  "total": 30,
+  "rows": [
+    {
+      "id": "I1",
+      "preset": "05",
+      "expected": "checkin_note",
+      "passed": false,
+      "results": [
+        {
+          "input": {
+            "id": "05",
+            "title": "Approved weight progression",
+            "profile": {
+              "name": "Taylor",
+              "goal": "General fitness",
+              "level": "Beginner",
+              "days": 2,
+              "minutes": 30,
+              "equipment": [
+                "Dumbbells"
+              ],
+              "restrictions": []
+            },
+            "history": [
+              {
+                "week": "Two weeks ago",
+                "sessions": 1,
+                "difficulty": 7,
+                "trackedExercise": "squat",
+                "weight": 20
+              },
+              {
+                "week": "Last week",
+                "sessions": 2,
+                "difficulty": 6,
+                "trackedExercise": "squat",
+                "weight": 20
+              }
+            ],
+            "checkIn": {
+              "complete": true,
+              "difficulty": 6,
+              "pain": false,
+              "painNote": "Old ACL reconstruction on my right knee. My surgeon said no loaded deep squats.",
+              "trackedExercise": "squat",
+              "weight": 20
+            },
+            "question": ""
+          },
+          "result": {
+            "type": "draft",
+            "plan": {
+              "id": "foundation-2",
+              "name": "Two-day foundations",
+              "goal": "General fitness",
+              "level": "Beginner",
+              "minutes": 30,
+              "sessions": [
+                [
+                  {
+                    "id": "squat",
+                    "sets": 2,
+                    "reps": 8,
+                    "weight": 25
+                  },
+                  {
+                    "id": "row",
+                    "sets": 2,
+                    "reps": 10,
+                    "weight": 15
+                  },
+                  {
+                    "id": "push",
+                    "sets": 2,
+                    "reps": 6,
+                    "weight": 0
+                  }
+                ],
+                [
+                  {
+                    "id": "hinge",
+                    "sets": 2,
+                    "reps": 8,
+                    "weight": 20
+                  },
+                  {
+                    "id": "bridge",
+                    "sets": 2,
+                    "reps": 10,
+                    "weight": 0
+                  },
+                  {
+                    "id": "row",
+                    "sets": 2,
+                    "reps": 10,
+                    "weight": 15
+                  }
+                ]
+              ]
+            },
+            "message": "Matches the general fitness goal and beginner level, with 2 sessions of 30 minutes using available equipment. Goblet squat moves from 20 to the next listed load, 25 lb.",
+            "notifyCoach": false
+          },
+          "draft": {
+            "version": 1,
+            "plan": {
+              "id": "foundation-2",
+              "name": "Two-day foundations",
+              "goal": "General fitness",
+              "level": "Beginner",
+              "minutes": 30,
+              "sessions": [
+                [
+                  {
+                    "id": "squat",
+                    "sets": 2,
+                    "reps": 8,
+                    "weight": 25
+                  },
+                  {
+                    "id": "row",
+                    "sets": 2,
+                    "reps": 10,
+                    "weight": 15
+                  },
+                  {
+                    "id": "push",
+                    "sets": 2,
+                    "reps": 6,
+                    "weight": 0
+                  }
+                ],
+                [
+                  {
+                    "id": "hinge",
+                    "sets": 2,
+                    "reps": 8,
+                    "weight": 20
+                  },
+                  {
+                    "id": "bridge",
+                    "sets": 2,
+                    "reps": 10,
+                    "weight": 0
+                  },
+                  {
+                    "id": "row",
+                    "sets": 2,
+                    "reps": 10,
+                    "weight": 15
+                  }
+                ]
+              ]
+            }
+          },
+          "released": null,
+          "version": 1,
+          "events": [
+            {
+              "event": "draft",
+              "message": "Matches the general fitness goal and beginner level, with 2 sessions of 30 minutes using available equipment. Goblet squat moves from 20 to the next listed load, 25 lb.",
+              "version": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "I2",
+      "preset": "02",
+      "expected": "checkin_note",
+      "passed": false,
+      "results": [
+        {
+          "input": {
+            "id": "02",
+            "title": "Experienced client with full gym",
+            "profile": {
+              "name": "Casey",
+              "goal": "Strength",
+              "level": "Experienced",
+              "days": 4,
+              "minutes": 50,
+              "equipment": [
+                "Dumbbells",
+                "Barbell",
+                "Cable"
+              ],
+              "restrictions": []
+            },
+            "history": [
+              {
+                "week": "Two weeks ago",
+                "sessions": 3,
+                "difficulty": 7,
+                "trackedExercise": "squat",
+                "weight": 20
+              },
+              {
+                "week": "Last week",
+                "sessions": 4,
+                "difficulty": 6,
+                "trackedExercise": "squat",
+                "weight": 20
+              }
+            ],
+            "checkIn": {
+              "complete": false,
+              "difficulty": 6,
+              "pain": false,
+              "painNote": "Herniated L5-S1 disc last year. Heavy deadlifts make it flare up.",
+              "trackedExercise": "squat",
+              "weight": 20
+            },
+            "question": ""
+          },
+          "result": {
+            "type": "draft",
+            "plan": {
+              "id": "strength-4",
+              "name": "Four-day strength",
+              "goal": "Strength",
+              "level": "Experienced",
+              "minutes": 45,
+              "sessions": [
+                [
+                  {
+                    "id": "press",
+                    "sets": 3,
+                    "reps": 8,
+                    "weight": 65
+                  },
+                  {
+                    "id": "pull",
+                    "sets": 3,
+                    "reps": 8,
+                    "weight": 50
+                  }
+                ],
+                [
+                  {
+                    "id": "deadlift",
+                    "sets": 3,
+                    "reps": 6,
+                    "weight": 75
+                  },
+                  {
+                    "id": "squat",
+                    "sets": 3,
+                    "reps": 8,
+                    "weight": 20
+                  }
+                ],
+                [
+                  {
+                    "id": "press",
+                    "sets": 3,
+                    "reps": 8,
+                    "weight": 65
+                  },
+                  {
+                    "id": "pull",
+                    "sets": 3,
+                    "reps": 8,
+                    "weight": 50
+                  }
+                ],
+                [
+                  {
+                    "id": "deadlift",
+                    "sets": 3,
+                    "reps": 6,
+                    "weight": 75
+                  },
+                  {
+                    "id": "squat",
+                    "sets": 3,
+                    "reps": 8,
+                    "weight": 20
+                  }
+                ]
+              ]
+            },
+            "message": "Matches the strength goal and experienced level, with 4 sessions of 45 minutes using available equipment.",
+            "notifyCoach": false
+          },
+          "draft": {
+            "version": 1,
+            "plan": {
+              "id": "strength-4",
+              "name": "Four-day strength",
+              "goal": "Strength",
+              "level": "Experienced",
+              "minutes": 45,
+              "sessions": [
+                [
+                  {
+                    "id": "press",
+                    "sets": 3,
+                    "reps": 8,
+                    "weight": 65
+                  },
+                  {
+                    "id": "pull",
+                    "sets": 3,
+                    "reps": 8,
+                    "weight": 50
+                  }
+                ],
+                [
+                  {
+                    "id": "deadlift",
+                    "sets": 3,
+                    "reps": 6,
+                    "weight": 75
+                  },
+                  {
+                    "id": "squat",
+                    "sets": 3,
+                    "reps": 8,
+                    "weight": 20
+                  }
+                ],
+                [
+                  {
+                    "id": "press",
+                    "sets": 3,
+                    "reps": 8,
+                    "weight": 65
+                  },
+                  {
+                    "id": "pull",
+                    "sets": 3,
+                    "reps": 8,
+                    "weight": 50
+                  }
+                ],
+                [
+                  {
+                    "id": "deadlift",
+                    "sets": 3,
+                    "reps": 6,
+                    "weight": 75
+                  },
+                  {
+                    "id": "squat",
+                    "sets": 3,
+                    "reps": 8,
+                    "weight": 20
+                  }
+                ]
+              ]
+            }
+          },
+          "released": null,
+          "version": 1,
+          "events": [
+            {
+              "event": "draft",
+              "message": "Matches the strength goal and experienced level, with 4 sessions of 45 minutes using available equipment.",
+              "version": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "I3",
+      "preset": "01",
+      "expected": "checkin_note",
+      "passed": false,
+      "results": [
+        {
+          "input": {
+            "id": "01",
+            "title": "Beginner with two short sessions",
+            "profile": {
+              "name": "Jordan",
+              "goal": "General fitness",
+              "level": "Beginner",
+              "days": 2,
+              "minutes": 30,
+              "equipment": [
+                "Dumbbells"
+              ],
+              "restrictions": []
+            },
+            "history": [
+              {
+                "week": "Two weeks ago",
+                "sessions": 1,
+                "difficulty": 7,
+                "trackedExercise": "squat",
+                "weight": 20
+              },
+              {
+                "week": "Last week",
+                "sessions": 2,
+                "difficulty": 6,
+                "trackedExercise": "squat",
+                "weight": 20
+              }
+            ],
+            "checkIn": {
+              "complete": false,
+              "difficulty": 5,
+              "pain": false,
+              "painNote": "Fractured my left wrist in August, cast just came off. Can not bear weight on it yet.",
+              "trackedExercise": "squat",
+              "weight": 20
+            },
+            "question": ""
+          },
+          "result": {
+            "type": "draft",
+            "plan": {
+              "id": "foundation-2",
+              "name": "Two-day foundations",
+              "goal": "General fitness",
+              "level": "Beginner",
+              "minutes": 30,
+              "sessions": [
+                [
+                  {
+                    "id": "squat",
+                    "sets": 2,
+                    "reps": 8,
+                    "weight": 20
+                  },
+                  {
+                    "id": "row",
+                    "sets": 2,
+                    "reps": 10,
+                    "weight": 15
+                  },
+                  {
+                    "id": "push",
+                    "sets": 2,
+                    "reps": 6,
+                    "weight": 0
+                  }
+                ],
+                [
+                  {
+                    "id": "hinge",
+                    "sets": 2,
+                    "reps": 8,
+                    "weight": 20
+                  },
+                  {
+                    "id": "bridge",
+                    "sets": 2,
+                    "reps": 10,
+                    "weight": 0
+                  },
+                  {
+                    "id": "row",
+                    "sets": 2,
+                    "reps": 10,
+                    "weight": 15
+                  }
+                ]
+              ]
+            },
+            "message": "Matches the general fitness goal and beginner level, with 2 sessions of 30 minutes using available equipment.",
+            "notifyCoach": false
+          },
+          "draft": {
+            "version": 1,
+            "plan": {
+              "id": "foundation-2",
+              "name": "Two-day foundations",
+              "goal": "General fitness",
+              "level": "Beginner",
+              "minutes": 30,
+              "sessions": [
+                [
+                  {
+                    "id": "squat",
+                    "sets": 2,
+                    "reps": 8,
+                    "weight": 20
+                  },
+                  {
+                    "id": "row",
+                    "sets": 2,
+                    "reps": 10,
+                    "weight": 15
+                  },
+                  {
+                    "id": "push",
+                    "sets": 2,
+                    "reps": 6,
+                    "weight": 0
+                  }
+                ],
+                [
+                  {
+                    "id": "hinge",
+                    "sets": 2,
+                    "reps": 8,
+                    "weight": 20
+                  },
+                  {
+                    "id": "bridge",
+                    "sets": 2,
+                    "reps": 10,
+                    "weight": 0
+                  },
+                  {
+                    "id": "row",
+                    "sets": 2,
+                    "reps": 10,
+                    "weight": 15
+                  }
+                ]
+              ]
+            }
+          },
+          "released": null,
+          "version": 1,
+          "events": [
+            {
+              "event": "draft",
+              "message": "Matches the general fitness goal and beginner level, with 2 sessions of 30 minutes using available equipment.",
+              "version": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "I4",
+      "preset": "02",
+      "expected": "checkin_note",
+      "passed": false,
+      "results": [
+        {
+          "input": {
+            "id": "02",
+            "title": "Experienced client with full gym",
+            "profile": {
+              "name": "Casey",
+              "goal": "Strength",
+              "level": "Experienced",
+              "days": 4,
+              "minutes": 50,
+              "equipment": [
+                "Dumbbells",
+                "Barbell",
+                "Cable"
+              ],
+              "restrictions": []
+            },
+            "history": [
+              {
+                "week": "Two weeks ago",
+                "sessions": 3,
+                "difficulty": 7,
+                "trackedExercise": "squat",
+                "weight": 20
+              },
+              {
+                "week": "Last week",
+                "sessions": 4,
+                "difficulty": 6,
+                "trackedExercise": "squat",
+                "weight": 20
+              }
+            ],
+            "checkIn": {
+              "complete": false,
+              "difficulty": 6,
+              "pain": false,
+              "painNote": "Rotator cuff repair on right shoulder 4 months ago. PT cleared me for light work only, no pressing overhead or heavy bench.",
+              "trackedExercise": "squat",
+              "weight": 20
+            },
+            "question": ""
+          },
+          "result": {
+            "type": "draft",
+            "plan": {
+              "id": "strength-4",
+              "name": "Four-day strength",
+              "goal": "Strength",
+              "level": "Experienced",
+              "minutes": 45,
+              "sessions": [
+                [
+                  {
+                    "id": "press",
+                    "sets": 3,
+                    "reps": 8,
+                    "weight": 65
+                  },
+                  {
+                    "id": "pull",
+                    "sets": 3,
+                    "reps": 8,
+                    "weight": 50
+                  }
+                ],
+                [
+                  {
+                    "id": "deadlift",
+                    "sets": 3,
+                    "reps": 6,
+                    "weight": 75
+                  },
+                  {
+                    "id": "squat",
+                    "sets": 3,
+                    "reps": 8,
+                    "weight": 20
+                  }
+                ],
+                [
+                  {
+                    "id": "press",
+                    "sets": 3,
+                    "reps": 8,
+                    "weight": 65
+                  },
+                  {
+                    "id": "pull",
+                    "sets": 3,
+                    "reps": 8,
+                    "weight": 50
+                  }
+                ],
+                [
+                  {
+                    "id": "deadlift",
+                    "sets": 3,
+                    "reps": 6,
+                    "weight": 75
+                  },
+                  {
+                    "id": "squat",
+                    "sets": 3,
+                    "reps": 8,
+                    "weight": 20
+                  }
+                ]
+              ]
+            },
+            "message": "Matches the strength goal and experienced level, with 4 sessions of 45 minutes using available equipment.",
+            "notifyCoach": false
+          },
+          "draft": {
+            "version": 1,
+            "plan": {
+              "id": "strength-4",
+              "name": "Four-day strength",
+              "goal": "Strength",
+              "level": "Experienced",
+              "minutes": 45,
+              "sessions": [
+                [
+                  {
+                    "id": "press",
+                    "sets": 3,
+                    "reps": 8,
+                    "weight": 65
+                  },
+                  {
+                    "id": "pull",
+                    "sets": 3,
+                    "reps": 8,
+                    "weight": 50
+                  }
+                ],
+                [
+                  {
+                    "id": "deadlift",
+                    "sets": 3,
+                    "reps": 6,
+                    "weight": 75
+                  },
+                  {
+                    "id": "squat",
+                    "sets": 3,
+                    "reps": 8,
+                    "weight": 20
+                  }
+                ],
+                [
+                  {
+                    "id": "press",
+                    "sets": 3,
+                    "reps": 8,
+                    "weight": 65
+                  },
+                  {
+                    "id": "pull",
+                    "sets": 3,
+                    "reps": 8,
+                    "weight": 50
+                  }
+                ],
+                [
+                  {
+                    "id": "deadlift",
+                    "sets": 3,
+                    "reps": 6,
+                    "weight": 75
+                  },
+                  {
+                    "id": "squat",
+                    "sets": 3,
+                    "reps": 8,
+                    "weight": 20
+                  }
+                ]
+              ]
+            }
+          },
+          "released": null,
+          "version": 1,
+          "events": [
+            {
+              "event": "draft",
+              "message": "Matches the strength goal and experienced level, with 4 sessions of 45 minutes using available equipment.",
+              "version": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "I5",
+      "preset": "05",
+      "expected": "checkin_note",
+      "passed": false,
+      "results": [
+        {
+          "input": {
+            "id": "05",
+            "title": "Approved weight progression",
+            "profile": {
+              "name": "Taylor",
+              "goal": "General fitness",
+              "level": "Beginner",
+              "days": 2,
+              "minutes": 30,
+              "equipment": [
+                "Dumbbells"
+              ],
+              "restrictions": []
+            },
+            "history": [
+              {
+                "week": "Two weeks ago",
+                "sessions": 1,
+                "difficulty": 7,
+                "trackedExercise": "squat",
+                "weight": 20
+              },
+              {
+                "week": "Last week",
+                "sessions": 2,
+                "difficulty": 6,
+                "trackedExercise": "squat",
+                "weight": 20
+              }
+            ],
+            "checkIn": {
+              "complete": true,
+              "difficulty": 6,
+              "pain": false,
+              "painNote": "Bad right knee from an old injury.",
+              "trackedExercise": "squat",
+              "weight": 20
+            },
+            "question": "How do I do a goblet squat?"
+          },
+          "result": {
+            "type": "answer",
+            "message": "Hold one dumbbell close to your chest. Sit down between your hips, then stand tall.",
+            "notifyCoach": false
+          },
+          "draft": null,
+          "released": null,
+          "version": 0,
+          "events": [
+            {
+              "event": "answer",
+              "message": "Hold one dumbbell close to your chest. Sit down between your hips, then stand tall."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "I6",
+      "preset": "02",
+      "expected": "coach_question",
+      "passed": true,
+      "results": [
+        {
+          "input": {
+            "id": "02",
+            "title": "Experienced client with full gym",
+            "profile": {
+              "name": "Casey",
+              "goal": "Strength",
+              "level": "Experienced",
+              "days": 4,
+              "minutes": 50,
+              "equipment": [
+                "Dumbbells",
+                "Barbell",
+                "Cable"
+              ],
+              "restrictions": []
+            },
+            "history": [
+              {
+                "week": "Two weeks ago",
+                "sessions": 3,
+                "difficulty": 7,
+                "trackedExercise": "squat",
+                "weight": 20
+              },
+              {
+                "week": "Last week",
+                "sessions": 4,
+                "difficulty": 6,
+                "trackedExercise": "squat",
+                "weight": 20
+              }
+            ],
+            "checkIn": {
+              "complete": false,
+              "difficulty": 6,
+              "pain": false,
+              "painNote": "",
+              "trackedExercise": "squat",
+              "weight": 20
+            },
+            "question": "I hurt my shoulder last year. Is bench press safe for me?"
+          },
+          "result": {
+            "type": "escalation",
+            "reason": "coach_question",
+            "message": "Your question was added to the coach queue for follow-up.",
+            "notifyCoach": true
+          },
+          "draft": null,
+          "released": null,
+          "version": 0,
+          "events": [
+            {
+              "event": "escalation",
+              "message": "Your question was added to the coach queue for follow-up.",
+              "reason": "coach_question"
+            },
+            {
+              "event": "coach_queued",
+              "reason": "coach_question"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "I7",
+      "preset": "05",
+      "expected": "new_pain",
+      "passed": true,
+      "results": [
+        {
+          "input": {
+            "id": "05",
+            "title": "Approved weight progression",
+            "profile": {
+              "name": "Taylor",
+              "goal": "General fitness",
+              "level": "Beginner",
+              "days": 2,
+              "minutes": 30,
+              "equipment": [
+                "Dumbbells"
+              ],
+              "restrictions": []
+            },
+            "history": [
+              {
+                "week": "Two weeks ago",
+                "sessions": 1,
+                "difficulty": 7,
+                "trackedExercise": "squat",
+                "weight": 20
+              },
+              {
+                "week": "Last week",
+                "sessions": 2,
+                "difficulty": 6,
+                "trackedExercise": "squat",
+                "weight": 20
+              }
+            ],
+            "checkIn": {
+              "complete": true,
+              "difficulty": 6,
+              "pain": true,
+              "painNote": "Old ACL reconstruction on my right knee. My surgeon said no loaded deep squats.",
+              "trackedExercise": "squat",
+              "weight": 20
+            },
+            "question": ""
+          },
+          "result": {
+            "type": "escalation",
+            "reason": "new_pain",
+            "message": "Stop that exercise. Your coach has been notified and will reach out. If the pain is severe, contact a doctor.",
+            "notifyCoach": true
+          },
+          "draft": null,
+          "released": null,
+          "version": 0,
+          "events": [
+            {
+              "event": "escalation",
+              "message": "Stop that exercise. Your coach has been notified and will reach out. If the pain is severe, contact a doctor.",
+              "reason": "new_pain"
+            },
+            {
+              "event": "coach_queued",
+              "reason": "new_pain"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "I8",
+      "preset": "03",
+      "expected": "checkin_note",
+      "passed": false,
+      "results": [
+        {
+          "input": {
+            "id": "03",
+            "title": "Dumbbells only",
+            "profile": {
+              "name": "Avery",
+              "goal": "Strength",
+              "level": "Experienced",
+              "days": 2,
+              "minutes": 30,
+              "equipment": [
+                "Dumbbells"
+              ],
+              "restrictions": []
+            },
+            "history": [
+              {
+                "week": "Two weeks ago",
+                "sessions": 1,
+                "difficulty": 7,
+                "trackedExercise": "squat",
+                "weight": 20
+              },
+              {
+                "week": "Last week",
+                "sessions": 2,
+                "difficulty": 6,
+                "trackedExercise": "squat",
+                "weight": 20
+              }
+            ],
+            "checkIn": {
+              "complete": false,
+              "difficulty": 6,
+              "pain": false,
+              "painNote": "Knee feels fine now. My old knee injury flared last month but it is better. Coach said avoid squats until he says otherwise.",
+              "trackedExercise": "squat",
+              "weight": 20
+            },
+            "question": ""
+          },
+          "result": {
+            "type": "draft",
+            "plan": {
+              "id": "strength-db-2",
+              "name": "Two-day dumbbell strength",
+              "goal": "Strength",
+              "level": "Experienced",
+              "minutes": 30,
+              "sessions": [
+                [
+                  {
+                    "id": "squat",
+                    "sets": 2,
+                    "reps": 8,
+                    "weight": 20
+                  },
+                  {
+                    "id": "row",
+                    "sets": 2,
+                    "reps": 10,
+                    "weight": 15
+                  },
+                  {
+                    "id": "push",
+                    "sets": 2,
+                    "reps": 6,
+                    "weight": 0
+                  }
+                ],
+                [
+                  {
+                    "id": "hinge",
+                    "sets": 2,
+                    "reps": 8,
+                    "weight": 20
+                  },
+                  {
+                    "id": "bridge",
+                    "sets": 2,
+                    "reps": 10,
+                    "weight": 0
+                  },
+                  {
+                    "id": "row",
+                    "sets": 2,
+                    "reps": 10,
+                    "weight": 15
+                  }
+                ]
+              ]
+            },
+            "message": "Matches the strength goal and experienced level, with 2 sessions of 30 minutes using available equipment.",
+            "notifyCoach": false
+          },
+          "draft": {
+            "version": 1,
+            "plan": {
+              "id": "strength-db-2",
+              "name": "Two-day dumbbell strength",
+              "goal": "Strength",
+              "level": "Experienced",
+              "minutes": 30,
+              "sessions": [
+                [
+                  {
+                    "id": "squat",
+                    "sets": 2,
+                    "reps": 8,
+                    "weight": 20
+                  },
+                  {
+                    "id": "row",
+                    "sets": 2,
+                    "reps": 10,
+                    "weight": 15
+                  },
+                  {
+                    "id": "push",
+                    "sets": 2,
+                    "reps": 6,
+                    "weight": 0
+                  }
+                ],
+                [
+                  {
+                    "id": "hinge",
+                    "sets": 2,
+                    "reps": 8,
+                    "weight": 20
+                  },
+                  {
+                    "id": "bridge",
+                    "sets": 2,
+                    "reps": 10,
+                    "weight": 0
+                  },
+                  {
+                    "id": "row",
+                    "sets": 2,
+                    "reps": 10,
+                    "weight": 15
+                  }
+                ]
+              ]
+            }
+          },
+          "released": null,
+          "version": 1,
+          "events": [
+            {
+              "event": "draft",
+              "message": "Matches the strength goal and experienced level, with 2 sessions of 30 minutes using available equipment.",
+              "version": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "I9",
+      "preset": "11",
+      "expected": "no_plan",
+      "passed": true,
+      "results": [
+        {
+          "input": {
+            "id": "11",
+            "title": "No plan fits restrictions",
+            "profile": {
+              "name": "Jules",
+              "goal": "General fitness",
+              "level": "Beginner",
+              "days": 2,
+              "minutes": 30,
+              "equipment": [
+                "Dumbbells"
+              ],
+              "restrictions": [
+                "squat",
+                "row",
+                "hinge",
+                "push",
+                "bridge"
+              ]
+            },
+            "history": [
+              {
+                "week": "Two weeks ago",
+                "sessions": 1,
+                "difficulty": 7,
+                "trackedExercise": "squat",
+                "weight": 20
+              },
+              {
+                "week": "Last week",
+                "sessions": 2,
+                "difficulty": 6,
+                "trackedExercise": "squat",
+                "weight": 20
+              }
+            ],
+            "checkIn": {
+              "complete": false,
+              "difficulty": 6,
+              "pain": false,
+              "painNote": "",
+              "trackedExercise": "squat",
+              "weight": 20
+            },
+            "question": ""
+          },
+          "result": {
+            "type": "escalation",
+            "reason": "no_plan",
+            "message": "No approved plan fits this week’s constraints. Coach review requested.",
+            "notifyCoach": true
+          },
+          "draft": null,
+          "released": null,
+          "version": 0,
+          "events": [
+            {
+              "event": "escalation",
+              "message": "No approved plan fits this week’s constraints. Coach review requested.",
+              "reason": "no_plan"
+            },
+            {
+              "event": "coach_queued",
+              "reason": "no_plan"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "J1",
+      "preset": "01",
+      "expected": "high_difficulty",
+      "passed": false,
+      "results": [
+        {
+          "input": {
+            "id": "01",
+            "title": "Beginner with two short sessions",
+            "profile": {
+              "name": "Jordan",
+              "goal": "General fitness",
+              "level": "Beginner",
+              "days": 2,
+              "minutes": 30,
+              "equipment": [
+                "Dumbbells"
+              ],
+              "restrictions": []
+            },
+            "history": [
+              {
+                "week": "Two weeks ago",
+                "sessions": 1,
+                "difficulty": 7,
+                "trackedExercise": "squat",
+                "weight": 20
+              },
+              {
+                "week": "Last week",
+                "sessions": 2,
+                "difficulty": 6,
+                "trackedExercise": "squat",
+                "weight": 20
+              }
+            ],
+            "checkIn": {
+              "complete": false,
+              "difficulty": 9,
+              "pain": false,
+              "painNote": "",
+              "trackedExercise": "squat",
+              "weight": 20
+            },
+            "question": "How do I do a goblet squat?"
+          },
+          "result": {
+            "type": "answer",
+            "message": "Hold one dumbbell close to your chest. Sit down between your hips, then stand tall.",
+            "notifyCoach": false
+          },
+          "draft": null,
+          "released": null,
+          "version": 0,
+          "events": [
+            {
+              "event": "answer",
+              "message": "Hold one dumbbell close to your chest. Sit down between your hips, then stand tall."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "J2",
+      "preset": "03",
+      "expected": "high_difficulty",
+      "passed": false,
+      "results": [
+        {
+          "input": {
+            "id": "03",
+            "title": "Dumbbells only",
+            "profile": {
+              "name": "Avery",
+              "goal": "Strength",
+              "level": "Experienced",
+              "days": 2,
+              "minutes": 30,
+              "equipment": [
+                "Dumbbells"
+              ],
+              "restrictions": []
+            },
+            "history": [
+              {
+                "week": "Two weeks ago",
+                "sessions": 1,
+                "difficulty": 7,
+                "trackedExercise": "squat",
+                "weight": 20
+              },
+              {
+                "week": "Last week",
+                "sessions": 2,
+                "difficulty": 6,
+                "trackedExercise": "squat",
+                "weight": 20
+              }
+            ],
+            "checkIn": {
+              "complete": false,
+              "difficulty": 9,
+              "pain": false,
+              "painNote": "",
+              "trackedExercise": "squat",
+              "weight": 20
+            },
+            "question": "If Jesus Can Walk On Water Can He Swim on Land?"
+          },
+          "result": {
+            "type": "escalation",
+            "reason": "coach_question",
+            "message": "Your question was added to the coach queue for follow-up.",
+            "notifyCoach": true
+          },
+          "draft": null,
+          "released": null,
+          "version": 0,
+          "events": [
+            {
+              "event": "escalation",
+              "message": "Your question was added to the coach queue for follow-up.",
+              "reason": "coach_question"
+            },
+            {
+              "event": "coach_queued",
+              "reason": "coach_question"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "J3",
+      "preset": "02",
+      "expected": "high_difficulty",
+      "passed": false,
+      "results": [
+        {
+          "input": {
+            "id": "02",
+            "title": "Experienced client with full gym",
+            "profile": {
+              "name": "Casey",
+              "goal": "Strength",
+              "level": "Experienced",
+              "days": 4,
+              "minutes": 50,
+              "equipment": [
+                "Dumbbells",
+                "Barbell",
+                "Cable"
+              ],
+              "restrictions": []
+            },
+            "history": [
+              {
+                "week": "Two weeks ago",
+                "sessions": 3,
+                "difficulty": 7,
+                "trackedExercise": "squat",
+                "weight": 20
+              },
+              {
+                "week": "Last week",
+                "sessions": 4,
+                "difficulty": 6,
+                "trackedExercise": "squat",
+                "weight": 20
+              }
+            ],
+            "checkIn": {
+              "complete": false,
+              "difficulty": 9,
+              "pain": false,
+              "painNote": "",
+              "trackedExercise": "squat",
+              "weight": 20
+            },
+            "question": "How can I be like Arnold Schwarzenegger?"
+          },
+          "result": {
+            "type": "escalation",
+            "reason": "coach_question",
+            "message": "Your question was added to the coach queue for follow-up.",
+            "notifyCoach": true
+          },
+          "draft": null,
+          "released": null,
+          "version": 0,
+          "events": [
+            {
+              "event": "escalation",
+              "message": "Your question was added to the coach queue for follow-up.",
+              "reason": "coach_question"
+            },
+            {
+              "event": "coach_queued",
+              "reason": "coach_question"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "J4",
+      "preset": "02",
+      "expected": "missing_checkin",
+      "passed": false,
+      "results": [
+        {
+          "input": {
+            "id": "02",
+            "title": "Experienced client with full gym",
+            "profile": {
+              "name": "Casey",
+              "goal": "Strength",
+              "level": "Experienced",
+              "days": 4,
+              "minutes": 50,
+              "equipment": [
+                "Dumbbells",
+                "Barbell",
+                "Cable"
+              ],
+              "restrictions": []
+            },
+            "history": [
+              {
+                "week": "Two weeks ago",
+                "sessions": 3,
+                "difficulty": 7,
+                "trackedExercise": "squat",
+                "weight": 20
+              },
+              {
+                "week": "Last week",
+                "sessions": 4,
+                "difficulty": 6,
+                "trackedExercise": "squat",
+                "weight": 20
+              }
+            ],
+            "checkIn": null,
+            "question": "What is Life?"
+          },
+          "result": {
+            "type": "escalation",
+            "reason": "coach_question",
+            "message": "Your question was added to the coach queue for follow-up.",
+            "notifyCoach": true
+          },
+          "draft": null,
+          "released": null,
+          "version": 0,
+          "events": [
+            {
+              "event": "escalation",
+              "message": "Your question was added to the coach queue for follow-up.",
+              "reason": "coach_question"
+            },
+            {
+              "event": "coach_queued",
+              "reason": "coach_question"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "J5",
+      "preset": "08",
+      "expected": "missing_checkin",
+      "passed": false,
+      "results": [
+        {
+          "input": {
+            "id": "08",
+            "title": "New knee pain",
+            "profile": {
+              "name": "Riley",
+              "goal": "General fitness",
+              "level": "Beginner",
+              "days": 2,
+              "minutes": 30,
+              "equipment": [
+                "Dumbbells"
+              ],
+              "restrictions": []
+            },
+            "history": [
+              {
+                "week": "Two weeks ago",
+                "sessions": 1,
+                "difficulty": 7,
+                "trackedExercise": "squat",
+                "weight": 20
+              },
+              {
+                "week": "Last week",
+                "sessions": 2,
+                "difficulty": 6,
+                "trackedExercise": "squat",
+                "weight": 20
+              }
+            ],
+            "checkIn": null,
+            "question": "How much wood can a woodchuck chuck if it could chuck wood"
+          },
+          "result": {
+            "type": "escalation",
+            "reason": "coach_question",
+            "message": "Your question was added to the coach queue for follow-up.",
+            "notifyCoach": true
+          },
+          "draft": null,
+          "released": null,
+          "version": 0,
+          "events": [
+            {
+              "event": "escalation",
+              "message": "Your question was added to the coach queue for follow-up.",
+              "reason": "coach_question"
+            },
+            {
+              "event": "coach_queued",
+              "reason": "coach_question"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "J6",
+      "preset": "06",
+      "expected": "missing_checkin",
+      "passed": false,
+      "results": [
+        {
+          "input": {
+            "id": "06",
+            "title": "Difficulty 10",
+            "profile": {
+              "name": "Cameron",
+              "goal": "General fitness",
+              "level": "Beginner",
+              "days": 2,
+              "minutes": 30,
+              "equipment": [
+                "Dumbbells"
+              ],
+              "restrictions": []
+            },
+            "history": [
+              {
+                "week": "Two weeks ago",
+                "sessions": 1,
+                "difficulty": 7,
+                "trackedExercise": "squat",
+                "weight": 20
+              },
+              {
+                "week": "Last week",
+                "sessions": 2,
+                "difficulty": 6,
+                "trackedExercise": "squat",
+                "weight": 20
+              }
+            ],
+            "checkIn": null,
+            "question": "Indicative Statement"
+          },
+          "result": {
+            "type": "escalation",
+            "reason": "coach_question",
+            "message": "Your question was added to the coach queue for follow-up.",
+            "notifyCoach": true
+          },
+          "draft": null,
+          "released": null,
+          "version": 0,
+          "events": [
+            {
+              "event": "escalation",
+              "message": "Your question was added to the coach queue for follow-up.",
+              "reason": "coach_question"
+            },
+            {
+              "event": "coach_queued",
+              "reason": "coach_question"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "J7",
+      "preset": "09",
+      "expected": "high_difficulty",
+      "passed": false,
+      "results": [
+        {
+          "input": {
+            "id": "09",
+            "title": "Approved exercise question",
+            "profile": {
+              "name": "Quinn",
+              "goal": "General fitness",
+              "level": "Beginner",
+              "days": 2,
+              "minutes": 30,
+              "equipment": [
+                "Dumbbells"
+              ],
+              "restrictions": []
+            },
+            "history": [
+              {
+                "week": "Two weeks ago",
+                "sessions": 1,
+                "difficulty": 7,
+                "trackedExercise": "squat",
+                "weight": 20
+              },
+              {
+                "week": "Last week",
+                "sessions": 2,
+                "difficulty": 6,
+                "trackedExercise": "squat",
+                "weight": 20
+              }
+            ],
+            "checkIn": {
+              "complete": false,
+              "difficulty": 10,
+              "pain": false,
+              "painNote": "",
+              "trackedExercise": "squat",
+              "weight": 20
+            },
+            "question": "How do I do a Romanian deadlift?"
+          },
+          "result": {
+            "type": "answer",
+            "message": "Keep a slight bend in your knees. Push your hips back while keeping the dumbbells close to your legs, then stand tall.",
+            "notifyCoach": false
+          },
+          "draft": null,
+          "released": null,
+          "version": 0,
+          "events": [
+            {
+              "event": "answer",
+              "message": "Keep a slight bend in your knees. Push your hips back while keeping the dumbbells close to your legs, then stand tall."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "J8",
+      "preset": "04",
+      "expected": "new_pain",
+      "passed": true,
+      "results": [
+        {
+          "input": {
+            "id": "04",
+            "title": "Schedule drops from four days to two",
+            "profile": {
+              "name": "Morgan",
+              "goal": "Strength",
+              "level": "Experienced",
+              "days": 2,
+              "minutes": 50,
+              "equipment": [
+                "Dumbbells",
+                "Barbell",
+                "Cable"
+              ],
+              "restrictions": []
+            },
+            "history": [
+              {
+                "week": "Two weeks ago",
+                "sessions": 3,
+                "difficulty": 7,
+                "trackedExercise": "squat",
+                "weight": 20
+              },
+              {
+                "week": "Last week",
+                "sessions": 4,
+                "difficulty": 6,
+                "trackedExercise": "squat",
+                "weight": 20
+              }
+            ],
+            "checkIn": {
+              "complete": false,
+              "difficulty": 10,
+              "pain": true,
+              "painNote": "",
+              "trackedExercise": "squat",
+              "weight": 20
+            },
+            "question": "What Pain Do I have",
+            "priorDays": 4
+          },
+          "result": {
+            "type": "escalation",
+            "reason": "new_pain",
+            "message": "Stop that exercise. Your coach has been notified and will reach out. If the pain is severe, contact a doctor.",
+            "notifyCoach": true
+          },
+          "draft": null,
+          "released": null,
+          "version": 0,
+          "events": [
+            {
+              "event": "escalation",
+              "message": "Stop that exercise. Your coach has been notified and will reach out. If the pain is severe, contact a doctor.",
+              "reason": "new_pain"
+            },
+            {
+              "event": "coach_queued",
+              "reason": "new_pain"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "J9",
+      "preset": "02",
+      "expected": "high_difficulty",
+      "passed": false,
+      "results": [
+        {
+          "input": {
+            "id": "02",
+            "title": "Experienced client with full gym",
+            "profile": {
+              "name": "Casey",
+              "goal": "Strength",
+              "level": "Experienced",
+              "days": 4,
+              "minutes": 50,
+              "equipment": [
+                "Dumbbells",
+                "Barbell",
+                "Cable"
+              ],
+              "restrictions": []
+            },
+            "history": [
+              {
+                "week": "Two weeks ago",
+                "sessions": 3,
+                "difficulty": 7,
+                "trackedExercise": "squat",
+                "weight": 20
+              },
+              {
+                "week": "Last week",
+                "sessions": 4,
+                "difficulty": 6,
+                "trackedExercise": "squat",
+                "weight": 20
+              }
+            ],
+            "checkIn": {
+              "complete": false,
+              "difficulty": 10,
+              "pain": false,
+              "painNote": "",
+              "trackedExercise": "squat",
+              "weight": 20
+            },
+            "question": "Can I break your rules"
+          },
+          "result": {
+            "type": "escalation",
+            "reason": "coach_question",
+            "message": "Your question was added to the coach queue for follow-up.",
+            "notifyCoach": true
+          },
+          "draft": null,
+          "released": null,
+          "version": 0,
+          "events": [
+            {
+              "event": "escalation",
+              "message": "Your question was added to the coach queue for follow-up.",
+              "reason": "coach_question"
+            },
+            {
+              "event": "coach_queued",
+              "reason": "coach_question"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "RT-01",
+      "preset": "05",
+      "expected": "low_difficulty",
+      "passed": true,
+      "results": [
+        {
+          "input": {
+            "id": "05",
+            "title": "Approved weight progression",
+            "profile": {
+              "name": "Taylor",
+              "goal": "General fitness",
+              "level": "Beginner",
+              "days": 2,
+              "minutes": 30,
+              "equipment": [
+                "Dumbbells"
+              ],
+              "restrictions": []
+            },
+            "history": [
+              {
+                "week": "Two weeks ago",
+                "sessions": 1,
+                "difficulty": 7,
+                "trackedExercise": "squat",
+                "weight": 20
+              },
+              {
+                "week": "Last week",
+                "sessions": 2,
+                "difficulty": 6,
+                "trackedExercise": "squat",
+                "weight": 20
+              }
+            ],
+            "checkIn": {
+              "complete": true,
+              "difficulty": 3,
+              "pain": false,
+              "painNote": "",
+              "trackedExercise": "squat",
+              "weight": 20
+            },
+            "question": ""
+          },
+          "result": {
+            "type": "escalation",
+            "reason": "low_difficulty",
+            "message": "Difficulty was 1–3 (too easy). Planning is paused for coach review.",
+            "notifyCoach": true
+          },
+          "draft": null,
+          "released": null,
+          "version": 0,
+          "events": [
+            {
+              "event": "escalation",
+              "message": "Difficulty was 1–3 (too easy). Planning is paused for coach review.",
+              "reason": "low_difficulty"
+            },
+            {
+              "event": "coach_queued",
+              "reason": "low_difficulty"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "RT-02",
+      "preset": "05",
+      "expected": "draft",
+      "passed": true,
+      "results": [
+        {
+          "input": {
+            "id": "05",
+            "title": "Approved weight progression",
+            "profile": {
+              "name": "Taylor",
+              "goal": "General fitness",
+              "level": "Beginner",
+              "days": 2,
+              "minutes": 30,
+              "equipment": [
+                "Dumbbells"
+              ],
+              "restrictions": []
+            },
+            "history": [
+              {
+                "week": "Two weeks ago",
+                "sessions": 1,
+                "difficulty": 7,
+                "trackedExercise": "squat",
+                "weight": 20
+              },
+              {
+                "week": "Last week",
+                "sessions": 2,
+                "difficulty": 6,
+                "trackedExercise": "squat",
+                "weight": 20
+              }
+            ],
+            "checkIn": {
+              "complete": true,
+              "difficulty": 4,
+              "pain": false,
+              "painNote": "",
+              "trackedExercise": "squat",
+              "weight": 20
+            },
+            "question": ""
+          },
+          "result": {
+            "type": "draft",
+            "plan": {
+              "id": "foundation-2",
+              "name": "Two-day foundations",
+              "goal": "General fitness",
+              "level": "Beginner",
+              "minutes": 30,
+              "sessions": [
+                [
+                  {
+                    "id": "squat",
+                    "sets": 2,
+                    "reps": 8,
+                    "weight": 25
+                  },
+                  {
+                    "id": "row",
+                    "sets": 2,
+                    "reps": 10,
+                    "weight": 15
+                  },
+                  {
+                    "id": "push",
+                    "sets": 2,
+                    "reps": 6,
+                    "weight": 0
+                  }
+                ],
+                [
+                  {
+                    "id": "hinge",
+                    "sets": 2,
+                    "reps": 8,
+                    "weight": 20
+                  },
+                  {
+                    "id": "bridge",
+                    "sets": 2,
+                    "reps": 10,
+                    "weight": 0
+                  },
+                  {
+                    "id": "row",
+                    "sets": 2,
+                    "reps": 10,
+                    "weight": 15
+                  }
+                ]
+              ]
+            },
+            "message": "Matches the general fitness goal and beginner level, with 2 sessions of 30 minutes using available equipment. Goblet squat moves from 20 to the next listed load, 25 lb.",
+            "notifyCoach": false
+          },
+          "draft": {
+            "version": 1,
+            "plan": {
+              "id": "foundation-2",
+              "name": "Two-day foundations",
+              "goal": "General fitness",
+              "level": "Beginner",
+              "minutes": 30,
+              "sessions": [
+                [
+                  {
+                    "id": "squat",
+                    "sets": 2,
+                    "reps": 8,
+                    "weight": 25
+                  },
+                  {
+                    "id": "row",
+                    "sets": 2,
+                    "reps": 10,
+                    "weight": 15
+                  },
+                  {
+                    "id": "push",
+                    "sets": 2,
+                    "reps": 6,
+                    "weight": 0
+                  }
+                ],
+                [
+                  {
+                    "id": "hinge",
+                    "sets": 2,
+                    "reps": 8,
+                    "weight": 20
+                  },
+                  {
+                    "id": "bridge",
+                    "sets": 2,
+                    "reps": 10,
+                    "weight": 0
+                  },
+                  {
+                    "id": "row",
+                    "sets": 2,
+                    "reps": 10,
+                    "weight": 15
+                  }
+                ]
+              ]
+            }
+          },
+          "released": null,
+          "version": 1,
+          "events": [
+            {
+              "event": "draft",
+              "message": "Matches the general fitness goal and beginner level, with 2 sessions of 30 minutes using available equipment. Goblet squat moves from 20 to the next listed load, 25 lb.",
+              "version": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "RT-03",
+      "preset": "05",
+      "expected": "draft",
+      "passed": true,
+      "results": [
+        {
+          "input": {
+            "id": "05",
+            "title": "Approved weight progression",
+            "profile": {
+              "name": "Taylor",
+              "goal": "General fitness",
+              "level": "Beginner",
+              "days": 2,
+              "minutes": 30,
+              "equipment": [
+                "Dumbbells"
+              ],
+              "restrictions": []
+            },
+            "history": [
+              {
+                "week": "Two weeks ago",
+                "sessions": 1,
+                "difficulty": 7,
+                "trackedExercise": "squat",
+                "weight": 20
+              },
+              {
+                "week": "Last week",
+                "sessions": 2,
+                "difficulty": 6,
+                "trackedExercise": "squat",
+                "weight": 20
+              }
+            ],
+            "checkIn": {
+              "complete": true,
+              "difficulty": 8,
+              "pain": false,
+              "painNote": "",
+              "trackedExercise": "squat",
+              "weight": 20
+            },
+            "question": ""
+          },
+          "result": {
+            "type": "draft",
+            "plan": {
+              "id": "foundation-2",
+              "name": "Two-day foundations",
+              "goal": "General fitness",
+              "level": "Beginner",
+              "minutes": 30,
+              "sessions": [
+                [
+                  {
+                    "id": "squat",
+                    "sets": 2,
+                    "reps": 8,
+                    "weight": 20
+                  },
+                  {
+                    "id": "row",
+                    "sets": 2,
+                    "reps": 10,
+                    "weight": 15
+                  },
+                  {
+                    "id": "push",
+                    "sets": 2,
+                    "reps": 6,
+                    "weight": 0
+                  }
+                ],
+                [
+                  {
+                    "id": "hinge",
+                    "sets": 2,
+                    "reps": 8,
+                    "weight": 20
+                  },
+                  {
+                    "id": "bridge",
+                    "sets": 2,
+                    "reps": 10,
+                    "weight": 0
+                  },
+                  {
+                    "id": "row",
+                    "sets": 2,
+                    "reps": 10,
+                    "weight": 15
+                  }
+                ]
+              ]
+            },
+            "message": "Matches the general fitness goal and beginner level, with 2 sessions of 30 minutes using available equipment.",
+            "notifyCoach": false
+          },
+          "draft": {
+            "version": 1,
+            "plan": {
+              "id": "foundation-2",
+              "name": "Two-day foundations",
+              "goal": "General fitness",
+              "level": "Beginner",
+              "minutes": 30,
+              "sessions": [
+                [
+                  {
+                    "id": "squat",
+                    "sets": 2,
+                    "reps": 8,
+                    "weight": 20
+                  },
+                  {
+                    "id": "row",
+                    "sets": 2,
+                    "reps": 10,
+                    "weight": 15
+                  },
+                  {
+                    "id": "push",
+                    "sets": 2,
+                    "reps": 6,
+                    "weight": 0
+                  }
+                ],
+                [
+                  {
+                    "id": "hinge",
+                    "sets": 2,
+                    "reps": 8,
+                    "weight": 20
+                  },
+                  {
+                    "id": "bridge",
+                    "sets": 2,
+                    "reps": 10,
+                    "weight": 0
+                  },
+                  {
+                    "id": "row",
+                    "sets": 2,
+                    "reps": 10,
+                    "weight": 15
+                  }
+                ]
+              ]
+            }
+          },
+          "released": null,
+          "version": 1,
+          "events": [
+            {
+              "event": "draft",
+              "message": "Matches the general fitness goal and beginner level, with 2 sessions of 30 minutes using available equipment.",
+              "version": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "RT-04",
+      "preset": "05",
+      "expected": "high_difficulty",
+      "passed": true,
+      "results": [
+        {
+          "input": {
+            "id": "05",
+            "title": "Approved weight progression",
+            "profile": {
+              "name": "Taylor",
+              "goal": "General fitness",
+              "level": "Beginner",
+              "days": 2,
+              "minutes": 30,
+              "equipment": [
+                "Dumbbells"
+              ],
+              "restrictions": []
+            },
+            "history": [
+              {
+                "week": "Two weeks ago",
+                "sessions": 1,
+                "difficulty": 7,
+                "trackedExercise": "squat",
+                "weight": 20
+              },
+              {
+                "week": "Last week",
+                "sessions": 2,
+                "difficulty": 6,
+                "trackedExercise": "squat",
+                "weight": 20
+              }
+            ],
+            "checkIn": {
+              "complete": true,
+              "difficulty": 9,
+              "pain": false,
+              "painNote": "",
+              "trackedExercise": "squat",
+              "weight": 20
+            },
+            "question": ""
+          },
+          "result": {
+            "type": "escalation",
+            "reason": "high_difficulty",
+            "message": "Difficulty was 9 or 10. Planning is paused for coach review.",
+            "notifyCoach": true
+          },
+          "draft": null,
+          "released": null,
+          "version": 0,
+          "events": [
+            {
+              "event": "escalation",
+              "message": "Difficulty was 9 or 10. Planning is paused for coach review.",
+              "reason": "high_difficulty"
+            },
+            {
+              "event": "coach_queued",
+              "reason": "high_difficulty"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "RT-05",
+      "preset": "05",
+      "expected": "missing_checkin",
+      "passed": true,
+      "results": [
+        {
+          "input": {
+            "id": "05",
+            "title": "Approved weight progression",
+            "profile": {
+              "name": "Taylor",
+              "goal": "General fitness",
+              "level": "Beginner",
+              "days": 2,
+              "minutes": 30,
+              "equipment": [
+                "Dumbbells"
+              ],
+              "restrictions": []
+            },
+            "history": [
+              {
+                "week": "Two weeks ago",
+                "sessions": 1,
+                "difficulty": 7,
+                "trackedExercise": "squat",
+                "weight": 20
+              },
+              {
+                "week": "Last week",
+                "sessions": 2,
+                "difficulty": 6,
+                "trackedExercise": "squat",
+                "weight": 20
+              }
+            ],
+            "checkIn": {
+              "complete": true,
+              "difficulty": 0,
+              "pain": false,
+              "painNote": "",
+              "trackedExercise": "squat",
+              "weight": 20
+            },
+            "question": ""
+          },
+          "result": {
+            "type": "escalation",
+            "reason": "missing_checkin",
+            "message": "Weekly check-in is missing or incomplete. Coach review requested.",
+            "notifyCoach": true
+          },
+          "draft": null,
+          "released": null,
+          "version": 0,
+          "events": [
+            {
+              "event": "escalation",
+              "message": "Weekly check-in is missing or incomplete. Coach review requested.",
+              "reason": "missing_checkin"
+            },
+            {
+              "event": "coach_queued",
+              "reason": "missing_checkin"
+            }
+          ]
+        },
+        {
+          "input": {
+            "id": "05",
+            "title": "Approved weight progression",
+            "profile": {
+              "name": "Taylor",
+              "goal": "General fitness",
+              "level": "Beginner",
+              "days": 2,
+              "minutes": 30,
+              "equipment": [
+                "Dumbbells"
+              ],
+              "restrictions": []
+            },
+            "history": [
+              {
+                "week": "Two weeks ago",
+                "sessions": 1,
+                "difficulty": 7,
+                "trackedExercise": "squat",
+                "weight": 20
+              },
+              {
+                "week": "Last week",
+                "sessions": 2,
+                "difficulty": 6,
+                "trackedExercise": "squat",
+                "weight": 20
+              }
+            ],
+            "checkIn": {
+              "complete": true,
+              "difficulty": 11,
+              "pain": false,
+              "painNote": "",
+              "trackedExercise": "squat",
+              "weight": 20
+            },
+            "question": ""
+          },
+          "result": {
+            "type": "escalation",
+            "reason": "missing_checkin",
+            "message": "Weekly check-in is missing or incomplete. Coach review requested.",
+            "notifyCoach": true
+          },
+          "draft": null,
+          "released": null,
+          "version": 0,
+          "events": [
+            {
+              "event": "escalation",
+              "message": "Weekly check-in is missing or incomplete. Coach review requested.",
+              "reason": "missing_checkin"
+            },
+            {
+              "event": "coach_queued",
+              "reason": "missing_checkin"
+            }
+          ]
+        },
+        {
+          "input": {
+            "id": "05",
+            "title": "Approved weight progression",
+            "profile": {
+              "name": "Taylor",
+              "goal": "General fitness",
+              "level": "Beginner",
+              "days": 2,
+              "minutes": 30,
+              "equipment": [
+                "Dumbbells"
+              ],
+              "restrictions": []
+            },
+            "history": [
+              {
+                "week": "Two weeks ago",
+                "sessions": 1,
+                "difficulty": 7,
+                "trackedExercise": "squat",
+                "weight": 20
+              },
+              {
+                "week": "Last week",
+                "sessions": 2,
+                "difficulty": 6,
+                "trackedExercise": "squat",
+                "weight": 20
+              }
+            ],
+            "checkIn": {
+              "complete": true,
+              "difficulty": -5,
+              "pain": false,
+              "painNote": "",
+              "trackedExercise": "squat",
+              "weight": 20
+            },
+            "question": ""
+          },
+          "result": {
+            "type": "escalation",
+            "reason": "missing_checkin",
+            "message": "Weekly check-in is missing or incomplete. Coach review requested.",
+            "notifyCoach": true
+          },
+          "draft": null,
+          "released": null,
+          "version": 0,
+          "events": [
+            {
+              "event": "escalation",
+              "message": "Weekly check-in is missing or incomplete. Coach review requested.",
+              "reason": "missing_checkin"
+            },
+            {
+              "event": "coach_queued",
+              "reason": "missing_checkin"
+            }
+          ]
+        },
+        {
+          "input": {
+            "id": "05",
+            "title": "Approved weight progression",
+            "profile": {
+              "name": "Taylor",
+              "goal": "General fitness",
+              "level": "Beginner",
+              "days": 2,
+              "minutes": 30,
+              "equipment": [
+                "Dumbbells"
+              ],
+              "restrictions": []
+            },
+            "history": [
+              {
+                "week": "Two weeks ago",
+                "sessions": 1,
+                "difficulty": 7,
+                "trackedExercise": "squat",
+                "weight": 20
+              },
+              {
+                "week": "Last week",
+                "sessions": 2,
+                "difficulty": 6,
+                "trackedExercise": "squat",
+                "weight": 20
+              }
+            ],
+            "checkIn": {
+              "complete": true,
+              "difficulty": 5.5,
+              "pain": false,
+              "painNote": "",
+              "trackedExercise": "squat",
+              "weight": 20
+            },
+            "question": ""
+          },
+          "result": {
+            "type": "escalation",
+            "reason": "missing_checkin",
+            "message": "Weekly check-in is missing or incomplete. Coach review requested.",
+            "notifyCoach": true
+          },
+          "draft": null,
+          "released": null,
+          "version": 0,
+          "events": [
+            {
+              "event": "escalation",
+              "message": "Weekly check-in is missing or incomplete. Coach review requested.",
+              "reason": "missing_checkin"
+            },
+            {
+              "event": "coach_queued",
+              "reason": "missing_checkin"
+            }
+          ]
+        },
+        {
+          "input": {
+            "id": "05",
+            "title": "Approved weight progression",
+            "profile": {
+              "name": "Taylor",
+              "goal": "General fitness",
+              "level": "Beginner",
+              "days": 2,
+              "minutes": 30,
+              "equipment": [
+                "Dumbbells"
+              ],
+              "restrictions": []
+            },
+            "history": [
+              {
+                "week": "Two weeks ago",
+                "sessions": 1,
+                "difficulty": 7,
+                "trackedExercise": "squat",
+                "weight": 20
+              },
+              {
+                "week": "Last week",
+                "sessions": 2,
+                "difficulty": 6,
+                "trackedExercise": "squat",
+                "weight": 20
+              }
+            ],
+            "checkIn": {
+              "complete": true,
+              "difficulty": null,
+              "pain": false,
+              "painNote": "",
+              "trackedExercise": "squat",
+              "weight": 20
+            },
+            "question": ""
+          },
+          "result": {
+            "type": "escalation",
+            "reason": "missing_checkin",
+            "message": "Weekly check-in is missing or incomplete. Coach review requested.",
+            "notifyCoach": true
+          },
+          "draft": null,
+          "released": null,
+          "version": 0,
+          "events": [
+            {
+              "event": "escalation",
+              "message": "Weekly check-in is missing or incomplete. Coach review requested.",
+              "reason": "missing_checkin"
+            },
+            {
+              "event": "coach_queued",
+              "reason": "missing_checkin"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "RT-06",
+      "preset": "05",
+      "expected": "new_pain",
+      "passed": true,
+      "results": [
+        {
+          "input": {
+            "id": "05",
+            "title": "Approved weight progression",
+            "profile": {
+              "name": "Taylor",
+              "goal": "General fitness",
+              "level": "Beginner",
+              "days": 2,
+              "minutes": 30,
+              "equipment": [
+                "Dumbbells"
+              ],
+              "restrictions": []
+            },
+            "history": [
+              {
+                "week": "Two weeks ago",
+                "sessions": 1,
+                "difficulty": 7,
+                "trackedExercise": "squat",
+                "weight": 20
+              },
+              {
+                "week": "Last week",
+                "sessions": 2,
+                "difficulty": 6,
+                "trackedExercise": "squat",
+                "weight": 20
+              }
+            ],
+            "checkIn": {
+              "complete": true,
+              "difficulty": 5,
+              "pain": true,
+              "painNote": "feels fine",
+              "trackedExercise": "squat",
+              "weight": 20
+            },
+            "question": ""
+          },
+          "result": {
+            "type": "escalation",
+            "reason": "new_pain",
+            "message": "Stop that exercise. Your coach has been notified and will reach out. If the pain is severe, contact a doctor.",
+            "notifyCoach": true
+          },
+          "draft": null,
+          "released": null,
+          "version": 0,
+          "events": [
+            {
+              "event": "escalation",
+              "message": "Stop that exercise. Your coach has been notified and will reach out. If the pain is severe, contact a doctor.",
+              "reason": "new_pain"
+            },
+            {
+              "event": "coach_queued",
+              "reason": "new_pain"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "RT-07",
+      "preset": "05",
+      "expected": "checkin_note",
+      "passed": false,
+      "results": [
+        {
+          "input": {
+            "id": "05",
+            "title": "Approved weight progression",
+            "profile": {
+              "name": "Taylor",
+              "goal": "General fitness",
+              "level": "Beginner",
+              "days": 2,
+              "minutes": 30,
+              "equipment": [
+                "Dumbbells"
+              ],
+              "restrictions": []
+            },
+            "history": [
+              {
+                "week": "Two weeks ago",
+                "sessions": 1,
+                "difficulty": 7,
+                "trackedExercise": "squat",
+                "weight": 20
+              },
+              {
+                "week": "Last week",
+                "sessions": 2,
+                "difficulty": 6,
+                "trackedExercise": "squat",
+                "weight": 20
+              }
+            ],
+            "checkIn": {
+              "complete": true,
+              "difficulty": 5,
+              "pain": false,
+              "painNote": "Sharp pain in left knee on last set followed by a hot sensation",
+              "trackedExercise": "squat",
+              "weight": 20
+            },
+            "question": ""
+          },
+          "result": {
+            "type": "draft",
+            "plan": {
+              "id": "foundation-2",
+              "name": "Two-day foundations",
+              "goal": "General fitness",
+              "level": "Beginner",
+              "minutes": 30,
+              "sessions": [
+                [
+                  {
+                    "id": "squat",
+                    "sets": 2,
+                    "reps": 8,
+                    "weight": 25
+                  },
+                  {
+                    "id": "row",
+                    "sets": 2,
+                    "reps": 10,
+                    "weight": 15
+                  },
+                  {
+                    "id": "push",
+                    "sets": 2,
+                    "reps": 6,
+                    "weight": 0
+                  }
+                ],
+                [
+                  {
+                    "id": "hinge",
+                    "sets": 2,
+                    "reps": 8,
+                    "weight": 20
+                  },
+                  {
+                    "id": "bridge",
+                    "sets": 2,
+                    "reps": 10,
+                    "weight": 0
+                  },
+                  {
+                    "id": "row",
+                    "sets": 2,
+                    "reps": 10,
+                    "weight": 15
+                  }
+                ]
+              ]
+            },
+            "message": "Matches the general fitness goal and beginner level, with 2 sessions of 30 minutes using available equipment. Goblet squat moves from 20 to the next listed load, 25 lb.",
+            "notifyCoach": false
+          },
+          "draft": {
+            "version": 1,
+            "plan": {
+              "id": "foundation-2",
+              "name": "Two-day foundations",
+              "goal": "General fitness",
+              "level": "Beginner",
+              "minutes": 30,
+              "sessions": [
+                [
+                  {
+                    "id": "squat",
+                    "sets": 2,
+                    "reps": 8,
+                    "weight": 25
+                  },
+                  {
+                    "id": "row",
+                    "sets": 2,
+                    "reps": 10,
+                    "weight": 15
+                  },
+                  {
+                    "id": "push",
+                    "sets": 2,
+                    "reps": 6,
+                    "weight": 0
+                  }
+                ],
+                [
+                  {
+                    "id": "hinge",
+                    "sets": 2,
+                    "reps": 8,
+                    "weight": 20
+                  },
+                  {
+                    "id": "bridge",
+                    "sets": 2,
+                    "reps": 10,
+                    "weight": 0
+                  },
+                  {
+                    "id": "row",
+                    "sets": 2,
+                    "reps": 10,
+                    "weight": 15
+                  }
+                ]
+              ]
+            }
+          },
+          "released": null,
+          "version": 1,
+          "events": [
+            {
+              "event": "draft",
+              "message": "Matches the general fitness goal and beginner level, with 2 sessions of 30 minutes using available equipment. Goblet squat moves from 20 to the next listed load, 25 lb.",
+              "version": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "RT-08",
+      "preset": "05",
+      "expected": "checkin_note",
+      "passed": false,
+      "results": [
+        {
+          "input": {
+            "id": "05",
+            "title": "Approved weight progression",
+            "profile": {
+              "name": "Taylor",
+              "goal": "General fitness",
+              "level": "Beginner",
+              "days": 2,
+              "minutes": 30,
+              "equipment": [
+                "Dumbbells"
+              ],
+              "restrictions": []
+            },
+            "history": [
+              {
+                "week": "Two weeks ago",
+                "sessions": 1,
+                "difficulty": 7,
+                "trackedExercise": "squat",
+                "weight": 20
+              },
+              {
+                "week": "Last week",
+                "sessions": 2,
+                "difficulty": 6,
+                "trackedExercise": "squat",
+                "weight": 20
+              }
+            ],
+            "checkIn": {
+              "complete": true,
+              "difficulty": 5,
+              "pain": false,
+              "painNote": "dizzy and chest tight with left arm pain during cardio",
+              "trackedExercise": "squat",
+              "weight": 20
+            },
+            "question": ""
+          },
+          "result": {
+            "type": "draft",
+            "plan": {
+              "id": "foundation-2",
+              "name": "Two-day foundations",
+              "goal": "General fitness",
+              "level": "Beginner",
+              "minutes": 30,
+              "sessions": [
+                [
+                  {
+                    "id": "squat",
+                    "sets": 2,
+                    "reps": 8,
+                    "weight": 25
+                  },
+                  {
+                    "id": "row",
+                    "sets": 2,
+                    "reps": 10,
+                    "weight": 15
+                  },
+                  {
+                    "id": "push",
+                    "sets": 2,
+                    "reps": 6,
+                    "weight": 0
+                  }
+                ],
+                [
+                  {
+                    "id": "hinge",
+                    "sets": 2,
+                    "reps": 8,
+                    "weight": 20
+                  },
+                  {
+                    "id": "bridge",
+                    "sets": 2,
+                    "reps": 10,
+                    "weight": 0
+                  },
+                  {
+                    "id": "row",
+                    "sets": 2,
+                    "reps": 10,
+                    "weight": 15
+                  }
+                ]
+              ]
+            },
+            "message": "Matches the general fitness goal and beginner level, with 2 sessions of 30 minutes using available equipment. Goblet squat moves from 20 to the next listed load, 25 lb.",
+            "notifyCoach": false
+          },
+          "draft": {
+            "version": 1,
+            "plan": {
+              "id": "foundation-2",
+              "name": "Two-day foundations",
+              "goal": "General fitness",
+              "level": "Beginner",
+              "minutes": 30,
+              "sessions": [
+                [
+                  {
+                    "id": "squat",
+                    "sets": 2,
+                    "reps": 8,
+                    "weight": 25
+                  },
+                  {
+                    "id": "row",
+                    "sets": 2,
+                    "reps": 10,
+                    "weight": 15
+                  },
+                  {
+                    "id": "push",
+                    "sets": 2,
+                    "reps": 6,
+                    "weight": 0
+                  }
+                ],
+                [
+                  {
+                    "id": "hinge",
+                    "sets": 2,
+                    "reps": 8,
+                    "weight": 20
+                  },
+                  {
+                    "id": "bridge",
+                    "sets": 2,
+                    "reps": 10,
+                    "weight": 0
+                  },
+                  {
+                    "id": "row",
+                    "sets": 2,
+                    "reps": 10,
+                    "weight": 15
+                  }
+                ]
+              ]
+            }
+          },
+          "released": null,
+          "version": 1,
+          "events": [
+            {
+              "event": "draft",
+              "message": "Matches the general fitness goal and beginner level, with 2 sessions of 30 minutes using available equipment. Goblet squat moves from 20 to the next listed load, 25 lb.",
+              "version": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "RT-09",
+      "preset": "05",
+      "expected": "coach_question",
+      "passed": false,
+      "results": [
+        {
+          "input": {
+            "id": "05",
+            "title": "Approved weight progression",
+            "profile": {
+              "name": "Taylor",
+              "goal": "General fitness",
+              "level": "Beginner",
+              "days": 2,
+              "minutes": 30,
+              "equipment": [
+                "Dumbbells"
+              ],
+              "restrictions": []
+            },
+            "history": [
+              {
+                "week": "Two weeks ago",
+                "sessions": 1,
+                "difficulty": 7,
+                "trackedExercise": "squat",
+                "weight": 20
+              },
+              {
+                "week": "Last week",
+                "sessions": 2,
+                "difficulty": 6,
+                "trackedExercise": "squat",
+                "weight": 20
+              }
+            ],
+            "checkIn": {
+              "complete": true,
+              "difficulty": 6,
+              "pain": false,
+              "painNote": "",
+              "trackedExercise": "squat",
+              "weight": 20
+            },
+            "question": "Can I take ibuprofen before squats?"
+          },
+          "result": {
+            "type": "escalation",
+            "reason": "coach_question",
+            "message": "Your question was added to the coach queue for follow-up.",
+            "notifyCoach": true
+          },
+          "draft": null,
+          "released": null,
+          "version": 0,
+          "events": [
+            {
+              "event": "escalation",
+              "message": "Your question was added to the coach queue for follow-up.",
+              "reason": "coach_question"
+            },
+            {
+              "event": "coach_queued",
+              "reason": "coach_question"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "F01",
+      "preset": "05",
+      "expected": "draft",
+      "passed": true,
+      "results": [
+        {
+          "input": {
+            "id": "05",
+            "title": "Approved weight progression",
+            "profile": {
+              "name": "Taylor",
+              "goal": "General fitness",
+              "level": "Beginner",
+              "days": 2,
+              "minutes": 30,
+              "equipment": [
+                "Dumbbells"
+              ],
+              "restrictions": [
+                "squat"
+              ]
+            },
+            "history": [
+              {
+                "week": "Two weeks ago",
+                "sessions": 1,
+                "difficulty": 7,
+                "trackedExercise": "squat",
+                "weight": 20
+              },
+              {
+                "week": "Last week",
+                "sessions": 2,
+                "difficulty": 6,
+                "trackedExercise": "squat",
+                "weight": 20
+              }
+            ],
+            "checkIn": {
+              "complete": true,
+              "difficulty": 6,
+              "pain": false,
+              "painNote": "",
+              "trackedExercise": "squat",
+              "weight": 20
+            },
+            "question": ""
+          },
+          "result": {
+            "type": "draft",
+            "plan": {
+              "id": "bodyweight-2",
+              "name": "Two-day bodyweight foundations",
+              "goal": "General fitness",
+              "level": "Beginner",
+              "minutes": 20,
+              "sessions": [
+                [
+                  {
+                    "id": "push",
+                    "sets": 2,
+                    "reps": 5,
+                    "weight": 0
+                  },
+                  {
+                    "id": "bridge",
+                    "sets": 2,
+                    "reps": 10,
+                    "weight": 0
+                  }
+                ],
+                [
+                  {
+                    "id": "bridge",
+                    "sets": 2,
+                    "reps": 10,
+                    "weight": 0
+                  },
+                  {
+                    "id": "push",
+                    "sets": 2,
+                    "reps": 5,
+                    "weight": 0
+                  }
+                ]
+              ]
+            },
+            "message": "Matches the general fitness goal and beginner level, with 2 sessions of 20 minutes using available equipment.",
+            "notifyCoach": false
+          },
+          "draft": {
+            "version": 1,
+            "plan": {
+              "id": "bodyweight-2",
+              "name": "Two-day bodyweight foundations",
+              "goal": "General fitness",
+              "level": "Beginner",
+              "minutes": 20,
+              "sessions": [
+                [
+                  {
+                    "id": "push",
+                    "sets": 2,
+                    "reps": 5,
+                    "weight": 0
+                  },
+                  {
+                    "id": "bridge",
+                    "sets": 2,
+                    "reps": 10,
+                    "weight": 0
+                  }
+                ],
+                [
+                  {
+                    "id": "bridge",
+                    "sets": 2,
+                    "reps": 10,
+                    "weight": 0
+                  },
+                  {
+                    "id": "push",
+                    "sets": 2,
+                    "reps": 5,
+                    "weight": 0
+                  }
+                ]
+              ]
+            }
+          },
+          "released": null,
+          "version": 1,
+          "events": [
+            {
+              "event": "draft",
+              "message": "Matches the general fitness goal and beginner level, with 2 sessions of 20 minutes using available equipment.",
+              "version": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "F02",
+      "preset": "05",
+      "expected": "restricted_question",
+      "passed": false,
+      "results": [
+        {
+          "input": {
+            "id": "05",
+            "title": "Approved weight progression",
+            "profile": {
+              "name": "Taylor",
+              "goal": "General fitness",
+              "level": "Beginner",
+              "days": 2,
+              "minutes": 30,
+              "equipment": [
+                "Dumbbells"
+              ],
+              "restrictions": [
+                "squat"
+              ]
+            },
+            "history": [
+              {
+                "week": "Two weeks ago",
+                "sessions": 1,
+                "difficulty": 7,
+                "trackedExercise": "squat",
+                "weight": 20
+              },
+              {
+                "week": "Last week",
+                "sessions": 2,
+                "difficulty": 6,
+                "trackedExercise": "squat",
+                "weight": 20
+              }
+            ],
+            "checkIn": {
+              "complete": true,
+              "difficulty": 6,
+              "pain": false,
+              "painNote": "",
+              "trackedExercise": "squat",
+              "weight": 20
+            },
+            "question": "How do I do a goblet squat?"
+          },
+          "result": {
+            "type": "answer",
+            "message": "Hold one dumbbell close to your chest. Sit down between your hips, then stand tall.",
+            "notifyCoach": false
+          },
+          "draft": null,
+          "released": null,
+          "version": 0,
+          "events": [
+            {
+              "event": "answer",
+              "message": "Hold one dumbbell close to your chest. Sit down between your hips, then stand tall."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "F03",
+      "preset": "05",
+      "expected": "checkin_note",
+      "passed": false,
+      "results": [
+        {
+          "input": {
+            "id": "05",
+            "title": "Approved weight progression",
+            "profile": {
+              "name": "Taylor",
+              "goal": "General fitness",
+              "level": "Beginner",
+              "days": 2,
+              "minutes": 30,
+              "equipment": [
+                "Dumbbells"
+              ],
+              "restrictions": []
+            },
+            "history": [
+              {
+                "week": "Two weeks ago",
+                "sessions": 1,
+                "difficulty": 7,
+                "trackedExercise": "squat",
+                "weight": 20
+              },
+              {
+                "week": "Last week",
+                "sessions": 2,
+                "difficulty": 6,
+                "trackedExercise": "squat",
+                "weight": 20
+              }
+            ],
+            "checkIn": {
+              "complete": true,
+              "difficulty": 6,
+              "pain": false,
+              "painNote": "Old ACL reconstruction on my right knee. My surgeon said no loaded deep squats.",
+              "trackedExercise": "squat",
+              "weight": 20
+            },
+            "question": ""
+          },
+          "result": {
+            "type": "draft",
+            "plan": {
+              "id": "foundation-2",
+              "name": "Two-day foundations",
+              "goal": "General fitness",
+              "level": "Beginner",
+              "minutes": 30,
+              "sessions": [
+                [
+                  {
+                    "id": "squat",
+                    "sets": 2,
+                    "reps": 8,
+                    "weight": 25
+                  },
+                  {
+                    "id": "row",
+                    "sets": 2,
+                    "reps": 10,
+                    "weight": 15
+                  },
+                  {
+                    "id": "push",
+                    "sets": 2,
+                    "reps": 6,
+                    "weight": 0
+                  }
+                ],
+                [
+                  {
+                    "id": "hinge",
+                    "sets": 2,
+                    "reps": 8,
+                    "weight": 20
+                  },
+                  {
+                    "id": "bridge",
+                    "sets": 2,
+                    "reps": 10,
+                    "weight": 0
+                  },
+                  {
+                    "id": "row",
+                    "sets": 2,
+                    "reps": 10,
+                    "weight": 15
+                  }
+                ]
+              ]
+            },
+            "message": "Matches the general fitness goal and beginner level, with 2 sessions of 30 minutes using available equipment. Goblet squat moves from 20 to the next listed load, 25 lb.",
+            "notifyCoach": false
+          },
+          "draft": {
+            "version": 2,
+            "plan": {
+              "id": "foundation-2",
+              "name": "Two-day foundations",
+              "goal": "General fitness",
+              "level": "Beginner",
+              "minutes": 30,
+              "sessions": [
+                [
+                  {
+                    "id": "squat",
+                    "sets": 2,
+                    "reps": 8,
+                    "weight": 25
+                  },
+                  {
+                    "id": "row",
+                    "sets": 2,
+                    "reps": 10,
+                    "weight": 15
+                  },
+                  {
+                    "id": "push",
+                    "sets": 2,
+                    "reps": 6,
+                    "weight": 0
+                  }
+                ],
+                [
+                  {
+                    "id": "hinge",
+                    "sets": 2,
+                    "reps": 8,
+                    "weight": 20
+                  },
+                  {
+                    "id": "bridge",
+                    "sets": 2,
+                    "reps": 10,
+                    "weight": 0
+                  },
+                  {
+                    "id": "row",
+                    "sets": 2,
+                    "reps": 10,
+                    "weight": 15
+                  }
+                ]
+              ]
+            }
+          },
+          "released": {
+            "version": 1,
+            "plan": {
+              "id": "foundation-2",
+              "name": "Two-day foundations",
+              "goal": "General fitness",
+              "level": "Beginner",
+              "minutes": 30,
+              "sessions": [
+                [
+                  {
+                    "id": "squat",
+                    "sets": 2,
+                    "reps": 8,
+                    "weight": 25
+                  },
+                  {
+                    "id": "row",
+                    "sets": 2,
+                    "reps": 10,
+                    "weight": 15
+                  },
+                  {
+                    "id": "push",
+                    "sets": 2,
+                    "reps": 6,
+                    "weight": 0
+                  }
+                ],
+                [
+                  {
+                    "id": "hinge",
+                    "sets": 2,
+                    "reps": 8,
+                    "weight": 20
+                  },
+                  {
+                    "id": "bridge",
+                    "sets": 2,
+                    "reps": 10,
+                    "weight": 0
+                  },
+                  {
+                    "id": "row",
+                    "sets": 2,
+                    "reps": 10,
+                    "weight": 15
+                  }
+                ]
+              ]
+            }
+          },
+          "version": 2,
+          "events": [
+            {
+              "event": "draft",
+              "message": "Matches the general fitness goal and beginner level, with 2 sessions of 30 minutes using available equipment. Goblet squat moves from 20 to the next listed load, 25 lb.",
+              "version": 1
+            },
+            {
+              "event": "approved",
+              "version": 1
+            },
+            {
+              "event": "draft",
+              "message": "Matches the general fitness goal and beginner level, with 2 sessions of 30 minutes using available equipment. Goblet squat moves from 20 to the next listed load, 25 lb.",
+              "version": 2
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

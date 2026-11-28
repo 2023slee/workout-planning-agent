@@ -1,6 +1,8 @@
 import { cases, exercises } from './data.mjs';
 import { startCase, generate, edit, approve, clientView, planForProfile, maxExerciseLoad } from './planner.mjs';
 
+import { readWorkouts, saveWorkout } from './workouts.mjs';
+
 const get = id => document.getElementById(id);
 const make = (tag, text, classes) => {
   const node = document.createElement(tag);
@@ -9,12 +11,14 @@ const make = (tag, text, classes) => {
   return node;
 };
 let state;
+let exerciseLogs;
+let runId;
 const tabs = [...document.querySelectorAll('.tab')];
 const stages = tabs.map(tab => tab.dataset.view);
 const summaries = {
   draft: 'Draft generated', escalation: 'Planning paused', answer: 'Library answer',
   coach_queued: 'Simulated coach notification', approved: 'Approved and released',
-  edited: 'Edited, awaiting approval', release_withdrawn: 'Approved plan withdrawn after pain report'
+  edited: 'Edited, awaiting approval', release_withdrawn: 'Previously approved preview withdrawn'
 };
 
 function selectView(view) {
@@ -62,9 +66,20 @@ function loadCase(id) {
   };
   const list = make('dl');
   for (const [label, value] of Object.entries(facts)) list.append(make('dt', label), make('dd', value));
+  list.lastElementChild.id = 'profile-restrictions';
   get('profile').replaceChildren(list);
-  get('history').replaceChildren(...input.history.map(row =>
-    make('p', `${row.week} · ${row.sessions} sessions · difficulty ${row.difficulty} · ${row.weight} lb goblet squat`)));
+  renderHistory();
+  runId = crypto.randomUUID();
+  const restrictions = Object.entries(exercises).map(([id, exercise]) => {
+    const label = make('label', undefined, 'toggle');
+    const input = make('input');
+    input.type = 'checkbox';
+    input.dataset.restriction = id;
+    input.checked = profile.restrictions.includes(id);
+    label.append(input, exercise.name);
+    return label;
+  });
+  get('restriction-options').replaceChildren(...restrictions);
   get('missing').checked = input.checkIn === null;
   get('checkin-fields').disabled = input.checkIn === null;
   get('difficulty').value = input.checkIn?.difficulty ?? 6;
@@ -77,7 +92,56 @@ function loadCase(id) {
   selectView('checkin');
 }
 
-function renderPlan(container, versioned) {
+function renderHistory() {
+  const history = get('history');
+  history.replaceChildren(...state.input.history.map(row =>
+    make('p', `${row.week} · ${row.sessions} sessions · difficulty ${row.difficulty} · ${row.weight} lb goblet squat`)));
+  try {
+    exerciseLogs = readWorkouts()[state.input.id] ?? [];
+    history.append(make('h3', 'Completed workouts'));
+    if (!exerciseLogs.length) history.append(make('p', 'No completed workouts saved yet.', 'muted'));
+    for (const workout of exerciseLogs.slice().reverse()) {
+      const details = make('details');
+      details.append(make('summary', `${new Date(workout.completedAt).toLocaleString()} · ${workout.plan} · Session ${workout.session}`));
+      for (const entry of workout.exercises) {
+        details.append(make('p', `${exercises[entry.id].name} · ${entry.sets} × ${entry.reps} · ${entry.weight} lb`));
+      }
+      history.append(details);
+    }
+  } catch {
+    exerciseLogs = [];
+    history.append(make('p', 'Workout storage is unavailable in this browser.', 'notice alert'));
+  }
+}
+
+function loggingControl(session, index, versioned) {
+  const id = `${runId}:${versioned.version}:${index}`;
+  const form = make('form', undefined, 'actions');
+  const button = make('button', 'Log completed as shown', 'outline');
+  button.disabled = exerciseLogs.some(record => record.id === id);
+  if (button.disabled) button.textContent = 'Workout logged';
+  const status = make('p', undefined, 'muted small');
+  status.setAttribute('role', 'status');
+  form.append(button, status);
+  form.addEventListener('submit', event => {
+    event.preventDefault();
+    try {
+      saveWorkout({
+        id, clientId: state.input.id, version: versioned.version, plan: versioned.plan.name,
+        session: index + 1, completedAt: new Date().toISOString(), exercises: session
+      });
+      renderHistory();
+      button.disabled = true;
+      button.textContent = 'Workout logged';
+      status.textContent = 'Saved to this browser’s training history.';
+    } catch {
+      status.textContent = 'Could not save this workout. Try again in a browser with local storage enabled.';
+    }
+  });
+  return form;
+}
+
+function renderPlan(container, versioned, allowLogging = false) {
   const { plan, version } = versioned;
   container.append(make('p', `${plan.name} · ${plan.minutes} min per session · Version ${version}`, 'chip'));
   if (plan.note) container.append(make('p', `Coach note · ${plan.note}`, 'notice'));
@@ -99,6 +163,7 @@ function renderPlan(container, versioned) {
       }
     }
     section.append(table);
+    if (allowLogging) section.append(loggingControl(session, index, versioned));
     container.append(section);
   });
 }
@@ -114,8 +179,11 @@ function render() {
   }
   if (state.result?.notifyCoach) {
     coach.append(make('p', 'Added to the simulated coach queue.', 'muted'));
-    if (state.input.checkIn?.painNote) coach.append(make('p', state.input.checkIn.painNote));
+    if (state.result.scope) coach.append(make('p', state.result.scope, 'muted'));
+    if (state.input.question?.trim()) coach.append(make('p', `Client question: ${state.input.question.trim()}`));
   }
+  const checkInNote = state.input.checkIn?.painNote ?? state.input.safetyReport?.note;
+  if (state.result && checkInNote?.trim()) coach.append(make('p', `Check-in note: ${checkInNote.trim()}`));
   if (state.draft) {
     const { version, plan } = state.draft;
     renderPlan(coach, state.draft);
@@ -159,11 +227,16 @@ function render() {
     if (released.version !== state.draft?.version) {
       client.append(make('p', `Showing approved version ${released.version}. Any new draft awaits coach approval.`, 'notice'));
     }
-    renderPlan(client, released);
+    if (state.result?.type === 'answer' || state.result?.reason === 'coach_question') {
+      client.append(make('p', state.result.message, 'notice'));
+      if (state.result.scope) client.append(make('p', state.result.scope, 'muted'));
+    }
+    renderPlan(client, released, true);
   } else {
     const display = state.result?.type === 'draft' ? 'Awaiting coach approval.' :
-      state.result?.type === 'answer' || state.result?.reason === 'new_pain' ? state.result.message : 'No plan released.';
+      state.result?.type === 'answer' || state.result?.type === 'escalation' ? state.result.message : 'No plan released.';
     client.append(make('p', display, 'notice'));
+    if (state.result?.scope) client.append(make('p', state.result.scope, 'muted'));
   }
 
   const events = get('events');
@@ -193,17 +266,21 @@ get('run-form').addEventListener('submit', event => {
   event.preventDefault();
   const loads = Object.fromEntries([...get('load-inputs').querySelectorAll('input')]
     .filter(input => input.value !== '').map(input => [input.dataset.exercise, input.valueAsNumber]));
+  const safetyReport = { pain: get('pain').checked, note: get('pain-note').value };
+  const profile = { ...state.input.profile, restrictions: [...get('restriction-options').querySelectorAll(':checked')]
+    .map(input => input.dataset.restriction) };
+  get('profile-restrictions').textContent = profile.restrictions.map(id => exercises[id].name).join(', ') || 'None';
   const checkIn = get('missing').checked ? null : {
     difficulty: get('difficulty').valueAsNumber, complete: get('complete').checked,
-    pain: get('pain').checked, painNote: get('pain-note').value, loads
+    pain: safetyReport.pain, painNote: safetyReport.note, loads
   };
-  state = generate({ ...state, input: { ...state.input, checkIn, question: get('question').value } });
+  state = generate({ ...state, input: { ...state.input, profile, checkIn, safetyReport, question: get('question').value } });
   render();
   selectView('coach');
   document.querySelector('[data-view="coach"]').focus();
 });
 get('download').addEventListener('click', () => {
-  const url = URL.createObjectURL(new Blob([JSON.stringify(state, null, 2)], { type: 'application/json' }));
+  const url = URL.createObjectURL(new Blob([JSON.stringify({ ...state, completedWorkouts: exerciseLogs }, null, 2)], { type: 'application/json' }));
   const anchor = make('a');
   anchor.href = url;
   anchor.download = `case-${state.input.id}-run.json`;

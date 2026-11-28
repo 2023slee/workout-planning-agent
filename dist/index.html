@@ -26,11 +26,11 @@
         <div class="card-title"><h2>Test case</h2><span id="case-count" class="chip"></span></div>
         <label for="cases" class="sr">Synthetic test case</label><select id="cases"></select>
         <div id="profile"></div>
-        <details><summary>Two weeks of training history</summary><div id="history"></div></details>
+        <details><summary>Training history and saved workouts</summary><div id="history"></div></details>
       </section>
       <section class="card" id="reviewer-guide">
         <h2>Reviewer guide</h2>
-        <ol><li>Run case 01 to see a standard draft.</li><li>Approve, edit the note, then compare the coach draft and client preview.</li><li>Run case 08 to see a simulated coach escalation.</li></ol>
+        <ol><li>Run case 01 to see a standard draft.</li><li>Approve, edit the note, then compare the coach draft and client preview.</li><li>Run case 05 with an injury note and the pain box unchecked to see a simulated coach escalation.</li></ol>
         <p class="muted small">Use synthetic information only. The coach role and all notifications are simulated in this browser.</p>
         <button class="outline" id="reset" type="button">Reset case</button>
       </section>
@@ -56,10 +56,12 @@
               <div class="fields" id="load-inputs"></div>
             </fieldset>
             <label class="toggle"><input id="complete" type="checkbox"> All prescribed sessions, sets, and reps completed</label>
+          </fieldset>
             <label class="toggle"><input id="pain" type="checkbox"> New pain reported</label>
             <label>Check-in note<input id="pain-note" maxlength="280" placeholder="Optional synthetic note"></label>
-          </fieldset>
+          <p class="muted small">A note pauses planning for coach review.</p>
           <label>Client question<input id="question" maxlength="280" placeholder="Optional exercise question"></label>
+          <details><summary>Coach-confirmed exercise restrictions</summary><div id="restriction-options" class="fields"></div></details>
           <div class="actions"><button class="primary" id="run" type="submit">Run agent</button></div>
         </form>
       </div>
@@ -72,6 +74,6 @@
     <div id="events" aria-live="polite"></div>
   </section>
 </main>
-<footer class="frame">70-445 · Product Management Track <span>Midpoint prototype</span></footer>
+<footer class="frame">70-445 · Product Management Track <span>Final evaluation sandbox</span></footer>
 </body>
 </html>

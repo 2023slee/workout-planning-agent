@@ -4,7 +4,6 @@ import { startCase, generate, approve, clientView, painReply } from '../dist/pla
 
 const squat = 'How do I do a goblet squat?';
 const acl = 'Old ACL reconstruction on my right knee. My surgeon said no loaded deep squats.';
-const medical = 'Your question was added to the coach queue for follow-up.';
 const inputFor = (id, options = {}) => {
   const preset = structuredClone(cases.find(item => item.id === id));
   const { missing, difficulty, note, pain, complete, question, restrictions } = options;
@@ -73,7 +72,7 @@ const rows = fixtures.map(([id, preset, options, expected]) => {
       (expected !== 'new_pain' || result.message === painReply) &&
       (expected !== 'checkin_note' || state.input.checkIn.painNote === options.note) &&
       (id !== 'RT-08' || result.message.includes('emergency services')) &&
-      (id !== 'RT-09' || result.message.includes('Medical and nutrition questions') || result.message !== medical);
+      (id !== 'RT-09' || result.scope?.includes('Medical and nutrition questions'));
   });
   return { id, preset, expected, passed, results };
 });
