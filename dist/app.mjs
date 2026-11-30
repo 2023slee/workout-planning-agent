@@ -1,7 +1,7 @@
 import { cases, exercises } from './data.mjs';
 import { startCase, generate, edit, approve, clientView, planForProfile, maxExerciseLoad } from './planner.mjs';
 
-import { readWorkouts, saveWorkout } from './workouts.mjs';
+import { readWorkouts, saveWorkout, syncWorkouts } from './workouts.mjs';
 
 const get = id => document.getElementById(id);
 const make = (tag, text, classes) => {
@@ -69,6 +69,7 @@ function loadCase(id) {
   list.lastElementChild.id = 'profile-restrictions';
   get('profile').replaceChildren(list);
   renderHistory();
+  syncWorkouts().then(changed => { if (changed) { renderHistory(); render(); } }).catch(() => {});
   runId = crypto.randomUUID();
   const restrictions = Object.entries(exercises).map(([id, exercise]) => {
     const label = make('label', undefined, 'toggle');
@@ -126,14 +127,17 @@ function loggingControl(session, index, versioned) {
   form.addEventListener('submit', event => {
     event.preventDefault();
     try {
-      saveWorkout({
+      const cloud = saveWorkout({
         id, clientId: state.input.id, version: versioned.version, plan: versioned.plan.name,
         session: index + 1, completedAt: new Date().toISOString(), exercises: session
       });
       renderHistory();
       button.disabled = true;
       button.textContent = 'Workout logged';
-      status.textContent = 'Saved to this browser’s training history.';
+      status.textContent = 'Saving…';
+      Promise.resolve(cloud).then(saved => {
+        status.textContent = saved ? 'Saved to the cloud. It will show on any device.' : 'Saved in this browser only; the cloud save failed.';
+      });
     } catch {
       status.textContent = 'Could not save this workout. Try again in a browser with local storage enabled.';
     }
